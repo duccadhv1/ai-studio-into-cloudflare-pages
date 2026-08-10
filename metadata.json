@@ -1,0 +1,6 @@
+{
+  "name": "AI Studio to Cloudflare Sync",
+  "description": "A landing page demonstrating the workflow of syncing Google AI Studio projects to GitHub and deploying on Cloudflare Pages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
